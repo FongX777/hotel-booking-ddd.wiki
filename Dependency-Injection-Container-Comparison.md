@@ -32,3 +32,9 @@ Refer to [npm packages for di container comparison](https://www.npmtrends.com/aw
 * awilix
 * bottlejs
 * inversify
+
+## Final Choice
+
+[awilix](https://github.com/jeffijoe/awilix) wins the battle for
+1. more lightweight than inversify
+2. better support Typescript than bottleJS
