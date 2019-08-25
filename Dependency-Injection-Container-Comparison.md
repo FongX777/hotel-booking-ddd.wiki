@@ -1,2 +1,1 @@
-# 
-What we
+# What we
