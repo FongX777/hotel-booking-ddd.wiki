@@ -7,7 +7,7 @@
 * Resolve and use
 
 ### step 1
-> src/booking/di-container/repository/hotelier/memory-repository.ts
+> ./src/booking/di-container/repository/hotelier/memory-repository.ts
 
 ```typescript
 // import your target class
@@ -30,7 +30,7 @@ container.register({
 export { container };
 ```
 ### step 2
-> src/booking/usecase/hotelier/\_\_tests__/login.spec.ts
+> ./src/booking/usecase/hotelier/\_\_tests__/login.spec.ts
 
 ```typescript
 // import your container
