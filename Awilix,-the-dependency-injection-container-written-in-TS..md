@@ -30,7 +30,7 @@ container.register({
 export { container };
 ```
 ### step 2
-> src/booking/usecase/hotelier/__tests__/login.spec.ts
+> src/booking/usecase/hotelier/\__tests__/login.spec.ts
 
 ```typescript
 // import your container
