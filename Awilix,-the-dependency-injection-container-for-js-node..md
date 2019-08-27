@@ -9,7 +9,7 @@
 ### step 1
 > src/booking/di-container/repository/hotelier/memory-repository.ts
 
-```
+```typescript
 // import your target class
 import { MemeryHotelierRepository } from '../../../adapter/repository/hotelier/memory-repository';
  
@@ -32,7 +32,7 @@ export { container };
 ### step 2
 > src/booking/usecase/hotelier/__tests__/login.spec.ts
 
-```
+```typescript
 // import your container
 import { container } from '../../../di-container/repository/hotelier/memory-repository';
 
