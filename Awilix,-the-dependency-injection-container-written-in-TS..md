@@ -44,29 +44,22 @@ const repo = container.resolve('memoryHotelierRepository');
 ## 3. Injection Mode (PROXY & CLASSIC)
 register時要不要把參數帶到進去，還是當成一般的object
 
- > InjectionMode.PROXY (default): 
+```InjectionMode.PROXY (default):```Injects a proxy to functions/constructors which looks like a regular object.
 
-Injects a proxy to functions/constructors which looks like a regular object.
- > InjectionMode.CLASSIC: 
-
-Parses the function/constructor parameters, and matches them with registrations in the container. 
-__Don't use this if you minify your code!__
+``` InjectionMode.CLASSIC:```Parses the function/constructor parameters, and matches them with registrations in the container. __Don't use this if you minify your code!__
 
 ## 4. LifeTime Management 
 控制被registered的modules中，是建新的 or 若同container則共用 or 全部共用
 
- > Lifetime.TRANSIENT: 
+```Lifetime.TRANSIENT:```This is the default. The registration is resolved every time it is needed. This means if you resolve a class more than once, you will get back a new instance every time.
 
-This is the default. The registration is resolved every time it is needed. This means if you resolve a class more than once, you will get back a new instance every time.
- > Lifetime.SCOPED: 
+``` Lifetime.SCOPED:```The registration is scoped to the container - that means that the resolved value will be reused when resolved from the same scope (or a child scope).
 
-The registration is scoped to the container - that means that the resolved value will be reused when resolved from the same scope (or a child scope).
- > Lifetime.SINGLETON: 
-
-The registration is always reused no matter what - that means that the resolved value is cached in the root container.
+``` Lifetime.SINGLETON:```The registration is always reused no matter what - that means that the resolved value is cached in the root container.
 
 ## 5. Disposing
 像connection pools 的東西可以被釋放
+
 ```
 import { createContainer, asClass } from 'awilix'
 import pg from 'pg'
