@@ -34,7 +34,6 @@
 
 The final decision is
 * file name: kebab Case
-* 
 
 From Airbnb JS styles:
 * [23.6 A base filename should exactly match the name of its default export.](https://github.com/airbnb/javascript#naming--filename-matches-export)
@@ -48,6 +47,10 @@ From [Folder and file structure for the test project](https://subscription.packt
 ![img](https://static.packt-cdn.com/products/9781787280038/graphics/8db28d0e-565c-4ed9-91cf-73411a0d403c.png)
 
 
+https://github.com/microsoft/vscode
+https://github.com/ant-design/ant-design/tree/master/components/button
+https://github.com/microsoft/web-build-tools
+https://github.com/typeorm/typeorm/blob/master/src/common/ObjectLiteral.ts
 
 ### Resources
 
